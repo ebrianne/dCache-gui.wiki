@@ -19,11 +19,17 @@ A wiki is available [[here|http://flcwiki.desy.de/GridInstall]] to install the e
 == Installation ==
 
 Installation is simple. Get the latest version from git : https://github.com/ebrianne/dCache-gui.git
+<pre>
      git clone https://github.com/ebrianne/dCache-gui.git
+</pre>
 Create a build folder :
+<pre>
      mkdir build
      cd build
+</pre>
 Then do the build by typing :
+<pre>
      cmake -DCMAKE_INSTALL_PREFIX=<path/to/install> -DCMAKE_PREFIX_PATH=<path/to/Qt5> ..
      make
      make install
+</pre>
