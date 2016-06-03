@@ -1,6 +1,8 @@
 # Welcome to the dCache-gui wiki!
 
-![](http://sciencepad.web.cern.ch/sites/sciencepad.web.cern.ch/files/logos/dCache-logo.png) ![](http://www.hep.manchester.ac.uk/calice/images/CALICE-Logo-2_shadow.png) ![](https://pr.desy.de/sites2009/site_pr/content/e223/e55123/DESY-Logo-cyan_ger.jpg)
+![](http://sciencepad.web.cern.ch/sites/sciencepad.web.cern.ch/files/logos/dCache-logo.png)
+![](http://www.hep.manchester.ac.uk/calice/images/CALICE-Logo-2_shadow.png)
+![](https://pr.desy.de/sites2009/site_pr/content/e223/e55123/DESY-Logo-cyan_ger.jpg)
 ___
 
 ## Information
@@ -12,7 +14,7 @@ ___
 
 ## Requirements 
 
-* cmake 2.6 minimum
+* CMake 2.6 minimum
 * Qt version 5 minimum
 * Doxygen (optional)
 * Git (optional)
@@ -22,4 +24,12 @@ ___
 
 ## Installation
 
-
+Installation is simple. Get the latest version from git : https://github.com/ebrianne/dCache-gui.git
+     git clone https://github.com/ebrianne/dCache-gui.git
+Create a build folder :
+     mkdir build
+     cd build
+Then do the build by typing :
+     cmake -DCMAKE_INSTALL_PREFIX=<path/to/install> -DCMAKE_PREFIX_PATH=<path/to/Qt5> ..
+     make
+     make install
