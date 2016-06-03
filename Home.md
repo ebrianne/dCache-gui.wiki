@@ -1,6 +1,6 @@
 # Welcome to the dCache-gui wiki!
 
-![](https://lh4.googleusercontent.com/-KsItzsYmH1U/AAAAAAAAAAI/AAAAAAAAAFk/aKgKiNMcb90/photo.jpg) ![](http://www.hep.manchester.ac.uk/calice/images/CALICE-Logo-2_shadow.png) ![](https://pr.desy.de/sites2009/site_pr/content/e223/e228/infoboxContent284/DESY-Logo-cyan-RGB_ger.gif)
+![](https://lh4.googleusercontent.com/-KsItzsYmH1U/AAAAAAAAAAI/AAAAAAAAAFk/aKgKiNMcb90/photo.jpg) ![](http://www.hep.manchester.ac.uk/calice/images/CALICE-Logo-2_shadow.png) ![](https://pr.desy.de/sites2009/site_pr/content/e223/e55123/DESY-Logo-cyan_ger.jpg)
 ___
 
 ## Information
