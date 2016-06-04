@@ -9,6 +9,7 @@ A wiki is available [[here|http://flcwiki.desy.de/GridInstall]] to install the e
 ----
 == Requirements ==
 
+* g++ 4.7 minimum
 * CMake 2.6 minimum
 * Qt version 5 REQUIRED
 * Doxygen (optional)
